@@ -16,4 +16,4 @@ python3 main.py
 
 The image is a dark-navy newspaper front page: one painted hero panel for the
 day's biggest story, ten news cards, and a two-line market ticker from the
-Friday 28 November 2026 close.
+Friday 27 November 2026 close (markets were shut on Saturday 28 November).
